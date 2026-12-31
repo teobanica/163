@@ -1,0 +1,3 @@
+Grid translation identities: 324
+Mixed resolvent identities: 45
+Polynomial primitive identities: 396

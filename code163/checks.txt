@@ -1,0 +1,9 @@
+MATCH padic_check
+MATCH padic2_check
+MATCH probability3
+MATCH rootdigits
+MATCH segments
+MATCH units
+MATCH minors
+MATCH kreweras
+PASS on 8 programs.

@@ -1,0 +1,5 @@
+Critical products checked 24032
+Quadratic graphs and strips agree 299 full 31
+Triple graphs 51 full 6
+Complete grids checked 4
+Quadratic transport through total degree 6 line tests 56

@@ -1,0 +1,8 @@
+Noncrossing partitions in degrees 1..9: 6917
+Fibonacci product in degrees 0..9: 1 1 3 8 21 55 144 377 987 2584
+Free sum of symmetric signs in degrees 0..9: 1 0 2 0 6 0 20 0 70 0
+Free product of symmetric signs in degrees 1..9: all zero
+Double zeros and complementary simple zeros at infinity: 36 and 25 pairs
+Complementary simple zeros with means -2 and 7: verified through degree 9
+Shifted determinants for (0,2,3) and (0,-1,5), sizes 1..4: -2 -349 -390150 4228250625
+Shifted determinants for (1,1,1) and (2,-1,3), sizes 1..4: 0 -81 -19683 -52612659

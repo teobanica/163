@@ -1,0 +1,11 @@
+p 5 roots 0,1/4 unit 1 depths 1 5 ranks from top to successive lower levels 1 1 1 1
+p 5 roots 0,1/3 unit 1 depths 1 5 ranks from top to successive lower levels 2 2 2 2
+p 5 roots 0,1/4 unit 2 depths 1 5 ranks from top to successive lower levels 1 1 1 1
+p 5 roots 0,1/3 unit 2 depths 1 5 ranks from top to successive lower levels 2 2 2 2
+p 2 roots 0,1/3,2/3,0 unit 1 depths 2 9 ranks from top to successive lower levels 1 1 1 1 1 1 2
+p 2 roots 0,1/7,3/7 unit 1 depths 2 9 ranks from top to successive lower levels 3 3 3 3 3 3 3
+p 3 roots 0,1/2,1/2 unit 2 depths 1 6 ranks from top to successive lower levels 1 1 1 1 1
+p 3 roots 0,1/4,3/4 unit 1 depths 2 6 ranks from top to successive lower levels 3 3 3 3
+p 5 roots 0,1/4,1/2,0 unit 2 depths 1 4 ranks from top to successive lower levels 1 1 1
+p 5 roots 0,1/3,2/3,0,2/3 unit 1 depths 1 4 ranks from top to successive lower levels 1 2 2
+Exact weight pairs, max recursions, multilevel comparisons: 21401 114 88

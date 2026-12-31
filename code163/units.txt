@@ -1,0 +1,2 @@
+VI. Three-step product modulo 3 at t = 3 [[0, 0], [1, 2]]
+VI. Three-step product modulo 3 at t = -3 [[0, 0], [1, 0]]

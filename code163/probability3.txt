@@ -1,0 +1,5 @@
+Additive symmetric signs through order 40
+Product of centered signs through order 40
+Two double zeros at infinity: 36 pairs through order 40
+Complementary simple zeros at infinity: 25 pairs through order 40
+Fibonacci example through order 40
