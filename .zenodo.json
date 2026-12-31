@@ -1,0 +1,22 @@
+{
+  "title": "Arithmetic easiness VI: p-adic moments and free convolution",
+  "description": "We determine the threshold for compact bounded realizations of Poisson moments over the p-adic numbers. We characterize finite-order functionals with D-finite moment series and apply the criterion to free sums and products. This release includes the 46-page preprint, LaTeX source, programs and reference outputs.",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Universit\u00e9",
+      "orcid": "0000-0003-4680-0364"
+    },
+    {
+      "name": "Pineda Montoya, Santiago"
+    }
+  ],
+  "keywords": [
+    "p-adic measure",
+    "free convolution",
+    "moment problem",
+    "quantum permutation group"
+  ]
+}
